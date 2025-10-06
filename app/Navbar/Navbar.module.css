@@ -1,0 +1,264 @@
+.navbar {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  color: white;
+  display: flex;
+  justify-content: center;
+  padding: 1rem 0;
+}
+
+.navbarInner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 60%;
+  padding: 10px;
+  background-color: black;
+  border-radius: 50px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+}
+
+.logoContainer a {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+
+.logoText {
+  color: white;
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
+}
+
+.navList {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 15px;
+  align-items: center;
+}
+
+.navLink {
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.navLink:hover {
+  color: #996ffd;
+}
+
+.navLink p {
+  font-weight: 300;
+  text-decoration: none;
+}
+
+.menuletsTalkButton {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 15px 20px;
+  background-color: #0d0d0d;
+  color: white;
+  border-radius: 30px;
+  font-weight: 300;
+  cursor: pointer;
+  font-size: 1rem;
+  display: none;
+  transition: 0.5s all ease;
+}
+
+.menuletsTalkButton:hover {
+  background-color: #996ffd;
+  box-shadow: 0 4px 10px rgba(153, 102, 253, 0.3);
+}
+
+.letsTalkButton {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 15px 20px;
+  background-color: #0d0d0d;
+  color: white;
+  border-radius: 30px;
+  font-weight: 300;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.5s all ease;
+}
+
+.letsTalkButton:hover {
+  background-color: #996ffd;
+  box-shadow: 0 4px 10px rgba(153, 102, 253, 0.3);
+}
+
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  position: relative;
+  z-index: 1001;
+}
+
+.hamburgerLine {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  margin: 5px 0;
+  transition: transform 0.3s ease;
+}
+
+.servicesDropdown {
+  position: relative;
+}
+
+.dropdownMenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+  background-color: #0d0d0d;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  display: none;
+  flex-direction: column;
+  min-width: 220px;
+  z-index: 100;
+  text-decoration: none;
+  animation: fadeIn 0.3s forwards;
+}
+
+.servicesDropdown:hover .dropdownMenu {
+  display: flex;
+}
+
+.dropdownMenuOpen {
+  display: flex;
+}
+
+.dropdownMenu li {
+  padding: 5px 20px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.dropdownLink {
+  text-decoration: none;
+}
+
+.dropdownLink p {
+  color: white;
+  text-decoration: none;
+  font-weight: 300;
+  transition: color 0.3s ease;
+}
+
+.dropdownLink:hover p {
+  color: #996ffd;
+}
+
+/* Media query for screens under 1000px */
+@media (max-width: 1000px) {
+  .navbarInner {
+    padding: 0.6rem 1rem;
+    width: 90%;
+  }
+
+  .navList {
+    display: none;
+  }
+
+  .letsTalkButton {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .navListOpen {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    right: 2%;
+    width: 250px;
+    background-color: black;
+    border-radius: 20px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    animation: slideIn 0.3s forwards;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    max-height: calc(100vh - 80px);
+    overflow-y: auto;
+  }
+
+  .navListOpen li {
+    width: 100%;
+    text-align: left;
+  }
+
+  .navListOpen .servicesDropdown {
+    position: static;
+  }
+
+  .navListOpen .dropdownMenu {
+    position: static;
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    padding-left: 20px;
+    animation: none;
+  }
+
+  /* Keep click-based behavior for mobile */
+  .navListOpen .dropdownMenuOpen {
+    display: flex;
+  }
+
+  .navListOpen .dropdownMenu li {
+    padding: 5px 0;
+  }
+
+  .navListOpen .menuletsTalkButton {
+    display: block;
+    width: 80%;
+    margin-top: 10px;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

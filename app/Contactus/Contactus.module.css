@@ -1,0 +1,146 @@
+.contactContainer {
+  padding: 8rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  color: white;
+  background-color: #000;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 1;
+}
+
+.contactContainer img {
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.contentWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  margin-bottom: 4rem;
+}
+
+@media (min-width: 768px) {
+  .contentWrapper {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.textSection {
+  width: 100%;
+  /* border: 2px solid red; */
+  /* flex: 1; */
+  text-align: left;
+}
+
+.textSection h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.textSection p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.infoBlock {
+  margin-top: 2rem;
+  text-align: left;
+  display: inline-block;
+}
+
+.infoBlock h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.infoBlock p {
+  margin: 0.5rem 0;
+}
+
+.infoBlock a {
+  color: #996ffd;
+  text-decoration: none;
+}
+
+.imageSection {
+  flex: 1;
+  text-align: center;
+}
+
+.formSection {
+  background-color: #1a1a1a;
+  padding: 2.5rem;
+  /* border: 2px solid red; */
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.formSection h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #996ffd;
+}
+
+.contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.formGroup label {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #ccc;
+}
+
+.formGroup input,
+.formGroup textarea {
+  background-color: #0d0d0d;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  padding: 1rem;
+  color: white;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus {
+  outline: none;
+  border-color: #996ffd;
+}
+
+.submitButton {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 1rem 2rem;
+  background-color: #0d0d0d;
+  color: white;
+  border-radius: 30px;
+  font-weight: 300;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: 0.5s all ease;
+  width: 100%;
+}
+
+.submitButton:hover {
+  background-color: #996ffd;
+  box-shadow: 0 4px 10px rgba(153, 102, 253, 0.3);
+}

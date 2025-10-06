@@ -1,0 +1,96 @@
+.container {
+  padding: 8rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  color: white;
+  background-color: #000;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.header h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #996ffd;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  color: #bbb;
+}
+
+.introSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  margin-bottom: 4rem;
+}
+
+@media (min-width: 768px) {
+  .introSection {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.textBlock {
+  flex: 1;
+  font-size: 1.2rem;
+  max-width: 650px;
+}
+
+.textBlock p {
+  line-height: 1.7;
+}
+
+.imageBlock {
+  flex: 1;
+  text-align: center;
+}
+
+.missionSection,
+.valuesSection {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.missionSection h2,
+.valuesSection h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .valuesGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.valueItem {
+  background-color: #1a1a1a;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.valueItem h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.8rem;
+  color: #996ffd;
+}
+
+.valueItem p {
+  line-height: 1.6;
+  color: #ccc;
+}

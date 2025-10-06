@@ -1,0 +1,83 @@
+.card {
+  flex: 0 0 calc(33.333% - 20px);
+  box-sizing: border-box;
+  padding: 20px;
+  background-color: #0d0d0d;
+  border: 1px solid rgba(225, 225, 225, 0.2);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 300px;
+  margin: 0 10px;
+}
+
+.text {
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.authorInfo {
+  display: flex;
+  align-items: center;
+  margin-top: -50px;
+}
+
+.authorImage {
+  width: 60px;
+  height: 60px;
+  border: 2px solid white;
+  border-radius: 50%;
+  margin-right: 20px;
+  object-fit: cover;
+}
+
+.authorDetails {
+  text-align: left;
+}
+
+.authorName {
+  font-size: 1.1em;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.authorTitle {
+  font-size: 0.9em;
+  color: white;
+}
+
+@media (max-width: 992px) {
+  .card {
+    flex: 0 0 calc(100% - 20px);
+    margin: 0 10px 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .card {
+    flex: 0 0 50%;
+    margin: 0 0 20px;
+    min-height: auto;
+  }
+
+  .text {
+    margin-bottom: 20px;
+  }
+
+  .authorInfo {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 15px;
+  }
+
+  .authorImage {
+    width: 50px;
+    height: 50px;
+    margin-right: 15px;
+  }
+}

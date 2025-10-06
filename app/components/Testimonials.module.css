@@ -1,0 +1,129 @@
+.testimonialsSection {
+  background-color: black;
+  color: white;
+  padding: 80px 20px;
+  width: 96%;
+  font-family: "Arial", sans-serif;
+  overflow: hidden;
+  /* border: 2px solid red; */
+}
+
+.container {
+  /* max-width: 1200px; */
+  margin: 0 auto;
+  text-align: center;
+}
+
+.header {
+  margin-bottom: 60px;
+}
+
+.starIcon {
+  width: 12%;
+  margin-bottom: -40px;
+}
+
+.mainHeading {
+  font-size: 3em;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.subHeading {
+  color: white;
+}
+
+.carouselWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  /* border: 2px solid red; */
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.carouselInner {
+  display: flex;
+  transition: transform 1s ease-in-out;
+}
+
+@media (max-width: 1200px) {
+  .mainHeading {
+    font-size: 2.5em;
+  }
+}
+
+@media (max-width: 992px) {
+  .testimonialsSection {
+    padding: 60px 15px;
+  }
+
+  .mainHeading {
+    font-size: 2em;
+    letter-spacing: 2px;
+  }
+  .carouselWrapper {
+    overflow: hidden;
+  }
+}
+
+@media (max-width: 768px) {
+  .testimonialsSection {
+    padding: 40px 10px;
+  }
+
+  .starIcon {
+    width: 20%;
+    margin-bottom: -20px;
+  }
+
+  .mainHeading {
+    font-size: 1.8em;
+  }
+
+  .carouselWrapper {
+    overflow: hidden;
+  }
+
+  .subHeading {
+    font-size: 0.9em;
+  }
+}
+
+@media (max-width: 576px) {
+  .testimonialsSection {
+    padding: 30px 5px;
+  }
+
+  .starIcon {
+    width: 25%;
+    margin-bottom: -15px;
+  }
+  .carouselWrapper {
+    overflow: hidden;
+  }
+
+  .mainHeading {
+    font-size: 1.5em;
+    letter-spacing: 1px;
+  }
+
+  .subHeading {
+    font-size: 0.8em;
+  }
+}
+
+@media (max-width: 480px) {
+  .starIcon {
+    width: 30%;
+  }
+
+  .carouselWrapper {
+    overflow: hidden;
+  }
+
+  .mainHeading {
+    font-size: 1.2em;
+  }
+}
