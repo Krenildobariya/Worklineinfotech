@@ -161,10 +161,12 @@ export default function Navbar() {
             </Link>
           </li>
           <li>
-            <button className={styles.menuletsTalkButton}>Let's Talk</button>
+            <button className={styles.menuletsTalkButton}>
+              Let&apos;s Talk
+            </button>
           </li>
         </ul>
-        <button className={styles.letsTalkButton}>Let's Talk</button>
+        <button className={styles.letsTalkButton}>Let&apos;s Talk</button>
       </div>
     </nav>
   );

@@ -31,8 +31,8 @@ export default function Home() {
           growth.
         </p>
 
-        {/* Let's Talk Button */}
-        <button className={styles.heroButton}>Let's Talk</button>
+        {/* Let&apos;s Talk Button */}
+        <button className={styles.heroButton}>Let&apos;s Talk</button>
 
         {/* Floating Icons/Logos */}
         <div className={styles.floatingIcons}>
@@ -141,7 +141,7 @@ export default function Home() {
             </h1>
             <p className={styles.description}>
               Lorem Ipsum is simply dummy text of the printing and typesetting
-              industry. Lorem Ipsum has been the industry's standard <br />{" "}
+              industry. Lorem Ipsum has been the industry&apos;s standard <br />{" "}
               dummy text ever since the 1500s, when an unknown printer took a
               galley of type and scrambled it to make a type specimen <br />{" "}
               book.
@@ -221,8 +221,8 @@ export default function Home() {
             <div className={styles.awssectiontext}>
               <p>
                 Lorem Ipsum is simply dummy text of the printing and typesetting
-                industry. Lorem Ipsum has been the industry's standard dummy{" "}
-                <br />
+                industry. Lorem Ipsum has been the industry&apos;s standard
+                dummy <br />
                 text ever since the 1500s, when an unknown printer took a galley
                 of type and scrambled it to make a type specimen book.
               </p>
@@ -293,7 +293,7 @@ export default function Home() {
               apps, and memorable <br /> brands that engage audiences, elevate
               user experiences, and foster business growth.
             </p>
-            <button>Let's Talk</button>
+            <button>Let&apos;s Talk</button>
             <img src="/images/g8.png" alt="" />
           </div>
         </section>
